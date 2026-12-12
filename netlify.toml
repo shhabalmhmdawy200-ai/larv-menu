@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  command = ""
+
+# The site's only page is named "indox.html.html"; serve it at the root URL.
+[[redirects]]
+  from = "/"
+  to = "/indox.html.html"
+  status = 200
